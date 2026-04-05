@@ -1,4 +1,4 @@
-import HabitTracker from "./habittracker";
+import HabitTracker from "./HabitTracker";
 
 export default function App() {
   return <HabitTracker />;
